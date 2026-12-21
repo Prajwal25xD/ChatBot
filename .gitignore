@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/storage/
+backend/.model_cache/
+node_modules/
+dist/
+*.log
+evaluation/last_run.json

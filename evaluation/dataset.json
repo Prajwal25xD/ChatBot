@@ -1,0 +1,332 @@
+{
+  "name": "helios-sample-v1",
+  "description": "25 questions over the fictional Helios Dynamics sample corpus (evaluation/sample_docs): 22 answerable (2 with conflicting sources, 1 two-part) and 3 unanswerable.",
+  "items": [
+    {
+      "id": "q01",
+      "question": "How many days of paid annual leave do full-time employees get?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "24 days of paid annual leave"
+        }
+      ],
+      "expected_facts": [
+        "24"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "How many unused leave days can be carried over, and when do they expire?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "carry over a maximum of 5 unused leave days"
+        }
+      ],
+      "expected_facts": [
+        "5",
+        "March 31"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "When is a medical certificate required for sick leave?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "A medical certificate is required"
+        }
+      ],
+      "expected_facts": [
+        "2 consecutive"
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "How much parental leave do secondary caregivers receive?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "Secondary caregivers receive 4 weeks"
+        }
+      ],
+      "expected_facts": [
+        "4 weeks"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "What is the daily meal reimbursement limit during business travel?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "reimbursed up to $65 per day"
+        }
+      ],
+      "expected_facts": [
+        "65"
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "How long is the probation period for new employees?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "probation period of 90 days"
+        }
+      ],
+      "expected_facts": [
+        "90"
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "Who has to approve learning budget requests above $500?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "Requests above $500 require approval"
+        }
+      ],
+      "expected_facts": [
+        "department head"
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "What is the annual bonus target for a Director?",
+      "evidence": [
+        {
+          "document": "employee_handbook.pdf",
+          "contains": "Title: Director; Annual Bonus Target: 18%"
+        }
+      ],
+      "expected_facts": [
+        "18%"
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "What is the minimum password length?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "at least 14 characters"
+        }
+      ],
+      "expected_facts": [
+        "14"
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "How often must passwords be rotated?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "rotated every 180 days"
+        }
+      ],
+      "expected_facts": [
+        "180"
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "Are SMS codes accepted as a second factor for MFA?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "SMS codes are not an accepted second factor"
+        }
+      ],
+      "expected_facts": [
+        "not"
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "How quickly must a lost or stolen device be reported?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "within 1 hour of discovery"
+        }
+      ],
+      "expected_facts": [
+        "1 hour"
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "Who must Severity 1 incidents be escalated to, and how fast?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "escalated to the Chief Information Security Officer within 30 minutes"
+        }
+      ],
+      "expected_facts": [
+        "Chief Information Security Officer",
+        "30 minutes"
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "How long is Confidential data retained?",
+      "evidence": [
+        {
+          "document": "it_security_policy.docx",
+          "contains": "Data Class: Confidential; Examples: Customer contracts; Retention: 7 years"
+        }
+      ],
+      "expected_facts": [
+        "7 years"
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "What is the unit price of the Courier Bot XL?",
+      "evidence": [
+        {
+          "document": "product_catalog.csv",
+          "contains": "product: Courier Bot XL"
+        }
+      ],
+      "expected_facts": [
+        "14250"
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "What is the maximum payload of the Atlas Arm Pro?",
+      "evidence": [
+        {
+          "document": "product_catalog.csv",
+          "contains": "product: Atlas Arm Pro"
+        }
+      ],
+      "expected_facts": [
+        "25"
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "What is the response time on the Premium support plan?",
+      "evidence": [
+        {
+          "document": "support_plans.xlsx",
+          "contains": "Plan: Premium"
+        }
+      ],
+      "expected_facts": [
+        "1 hour"
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "What is the headcount of the Pune office?",
+      "evidence": [
+        {
+          "document": "support_plans.xlsx",
+          "contains": "City: Pune"
+        }
+      ],
+      "expected_facts": [
+        "210"
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "How many days per week may employees work remotely?",
+      "evidence": [
+        {
+          "document": "remote_work_policy_2023.txt",
+          "contains": "up to 2 days per week"
+        },
+        {
+          "document": "remote_work_policy_2025.docx",
+          "contains": "up to 3 days per week"
+        }
+      ],
+      "expected_facts": [
+        "2",
+        "3"
+      ],
+      "expects_conflict": true
+    },
+    {
+      "id": "q20",
+      "question": "How much is the home office allowance?",
+      "evidence": [
+        {
+          "document": "remote_work_policy_2023.txt",
+          "contains": "allowance of $300"
+        },
+        {
+          "document": "remote_work_policy_2025.docx",
+          "contains": "allowance of $500"
+        }
+      ],
+      "expected_facts": [
+        "300",
+        "500"
+      ],
+      "expects_conflict": true
+    },
+    {
+      "id": "q21",
+      "question": "How long is the warranty on the Courier Bot, and what does the Standard support plan cost per month?",
+      "evidence": [
+        {
+          "document": "product_catalog.csv",
+          "contains": "product: Courier Bot; category"
+        },
+        {
+          "document": "support_plans.xlsx",
+          "contains": "Plan: Standard"
+        }
+      ],
+      "expected_facts": [
+        "12",
+        "499"
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "For how many working days per year may employees work from another country?",
+      "evidence": [
+        {
+          "document": "remote_work_policy_2025.docx",
+          "contains": "up to 20 working days per calendar year"
+        }
+      ],
+      "expected_facts": [
+        "20"
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "What is the company dress code?",
+      "evidence": [],
+      "expected_facts": [],
+      "answerable": false
+    },
+    {
+      "id": "q24",
+      "question": "Who is the CEO of Helios Dynamics?",
+      "evidence": [],
+      "expected_facts": [],
+      "answerable": false
+    },
+    {
+      "id": "q25",
+      "question": "What is the boiling point of tungsten?",
+      "evidence": [],
+      "expected_facts": [],
+      "answerable": false
+    }
+  ]
+}

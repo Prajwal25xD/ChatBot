@@ -1,0 +1,7 @@
+sku,product,category,unit_price_usd,warranty_months,max_payload_kg,battery_hours
+HX-100,Atlas Arm,Industrial Arm,18500,24,12,
+HX-200,Atlas Arm Pro,Industrial Arm,27900,36,25,
+MR-10,Courier Bot,Mobile Robot,9400,12,40,8
+MR-20,Courier Bot XL,Mobile Robot,14250,18,120,10
+SN-5,Vision Sensor Kit,Accessory,1200,12,,
+SW-1,FleetOS License (annual),Software,3600,,,
